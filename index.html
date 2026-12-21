@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 4 120 112'%3E %3Cdefs%3E%3CclipPath id='c'%3E%3Cpath d='M78 16C92 16 102 27 102 40C102 46 101 50 100 55C100 71 86 84 67 84C48 84 34 73 34 60C34 48 46 42 54 33C60 25 66 16 78 16Z'/%3E%3C/clipPath%3E%3C/defs%3E %3Cpath d='M44 62L13 80Q8 84 13 86.5Q16 87.5 20 86L50 74Z' fill='%2356709f' stroke='%231d2b4a' stroke-width='3' stroke-linejoin='round'/%3E %3Cpath d='M40 55L9 70Q4 73.5 8 77Q11 78.5 15 77L46 67Z' fill='%236f88ba' stroke='%231d2b4a' stroke-width='3' stroke-linejoin='round'/%3E %3Cpath d='M58 84L59 95M54 99Q59 93 64 99M70 82L71 95M66 99Q71 93 76 99' fill='none' stroke='%231d2b4a' stroke-width='3.5' stroke-linecap='round'/%3E %3Cpath d='M78 16C92 16 102 27 102 40C102 46 101 50 100 55C100 71 86 84 67 84C48 84 34 73 34 60C34 48 46 42 54 33C60 25 66 16 78 16Z' fill='%23e3935a'/%3E %3Cg clip-path='url%28%23c%29'%3E%3Cellipse cx='72' cy='80' rx='25' ry='15' fill='%23fbfaf6'/%3E%3Cpath d='M106 45C98 46.5 92 50 85 49.5C77 49 73 43 66 45C58 47.5 50 56 44 66C41 71 38 76 36 80L10 80L10 0L120 0Z' fill='%235d90d8'/%3E%3C/g%3E %3Cpath d='M78 16C92 16 102 27 102 40C102 46 101 50 100 55C100 71 86 84 67 84C48 84 34 73 34 60C34 48 46 42 54 33C60 25 66 16 78 16Z' fill='none' stroke='%231d2b4a' stroke-width='3.5'/%3E %3Cpath d='M66 42C54 40 44 48 38 60C36 64 37 68 41 69C54 70 68 62 72 52C73 47 71 43 66 42Z' fill='%234a78c2' stroke='%231d2b4a' stroke-width='3'/%3E %3Cpath d='M100 39.5Q107 40.3 113.5 44.4Q106 45.2 100 44.8Z' fill='%23454d5a' stroke='%231d2b4a' stroke-width='2' stroke-linejoin='round'/%3E %3Ccircle cx='88' cy='36.5' r='4.2' fill='%231d2b4a'/%3E %3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Playpen+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Fraunces:opsz,wght@9..144,400..700&family=Playpen+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
 /* Intro settings. Change the command the bird types, or play the intro only once per browser session. */
 window.BIRD_INTRO = { command: 'cd ~/vivien-chen', oncePerSession: false };
@@ -96,10 +96,12 @@ a:hover{color:var(--accent)}
 <style>
 .hero{padding-block:clamp(2.5rem,9vh,6rem) clamp(3rem,10vh,6.5rem)}
 .sample{color:var(--muted);margin:0 0 clamp(1.2rem,4vh,2.4rem)}
-.name{font:500 var(--h1)/1 "Playpen Sans","Comic Neue","Segoe Print",var(--display);letter-spacing:-.025em;margin:0;text-wrap:balance}
+.name{font:500 var(--h1)/1 "Bricolage Grotesque",var(--display);font-style:oblique 1deg;font-variation-settings:"opsz" 96,"wdth" 90;letter-spacing:-.035em;margin:0;text-wrap:balance}
 .perch{display:inline-block;position:relative;width:0;height:0;vertical-align:baseline}
 .perch__wire{position:absolute;left:.1em;top:-2px;width:100vw;height:6px;background:var(--pencil);-webkit-mask:var(--ruled) repeat-x;mask:var(--ruled) repeat-x}
 .lede{font-size:clamp(1.15rem,2.2vw,1.45rem);line-height:1.45;max-width:34em;margin:clamp(1.6rem,5vh,2.8rem) 0 0}
+.hero__tag{margin:clamp(1.3rem,4vh,2.2rem) 0 0;font-size:clamp(.95rem,1.7vw,1.15rem);color:var(--muted)}
+.hero__tag+.lede{margin-top:clamp(.9rem,2.5vh,1.3rem)}
 .hero__links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;list-style:none;padding:0;margin:1.6rem 0 0}
 
 /* The bird */
@@ -202,7 +204,8 @@ a:hover{color:var(--accent)}
       </g></g>
     </svg>
   </span></span></span></button></span></h1>
-  <p class="lede">Computer science major at Cornell University. I like building software that works with real-world data, and anything autonomous: machines that sense, plan and act on their own.</p>
+  <p class="hero__tag mono">Computer Science @ Cornell</p>
+  <p class="lede">Curious about AI, systems programming, and everything and anything autonomous.</p>
   <ul class="hero__links mono">
     <li><a href="mailto:vc365@cornell.edu">email</a></li>
     <li><a href="https://www.linkedin.com/in/vivien-chenn/">linkedin</a></li>
@@ -231,8 +234,26 @@ a:hover{color:var(--accent)}
 .exp__role{display:block;font-weight:600}
 .projects--exp .proj__meta{display:flex;flex-direction:column;align-items:flex-end;gap:.35rem;text-align:right}
 .exp__tech{white-space:normal;max-width:16.5rem;opacity:.85}
-.projects--exp .proj{grid-template-columns:minmax(9rem,14rem) 1fr auto}
-@media (max-width:44rem){.projects--exp .proj{grid-template-columns:1fr}.projects--exp .proj__meta{align-items:flex-start;text-align:left}.exp__tech{max-width:none}}
+/* experience rows: click to unfold the notes underneath */
+.projects--exp li{border-bottom:1px solid var(--line)}
+.projects--exp .exp__row,.exp__body{grid-template-columns:minmax(9rem,14rem) 1fr auto 1rem}
+.exp__row{width:100%;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.exp__row .exp__role{font-weight:600}
+.projects--exp .exp__row{align-items:center}
+.projects--exp .proj__name{display:flex;align-items:center;gap:1.15rem}
+.exp__logo{flex:none;width:2.5rem;height:2.5rem;color:var(--ink);transform:rotate(-2deg)}
+.projects--exp li:nth-child(even) .exp__logo{transform:rotate(1.6deg)}
+.exp__logo .sk-ink{stroke-width:2.3} .exp__logo .sk-fine{stroke-width:1.6} .exp__logo .sk-hair{stroke-width:.7}
+.exp__chev{width:1rem;height:1rem;align-self:center;fill:none;stroke:var(--muted);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s cubic-bezier(.22,1,.36,1),stroke .2s}
+.exp__row:hover .exp__chev,.exp__row:focus-visible .exp__chev{stroke:var(--ink)}
+.exp__row[aria-expanded="true"] .exp__chev{transform:rotate(90deg)}
+.exp__details{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .4s cubic-bezier(.22,1,.36,1),opacity .25s,visibility .4s}
+.exp__row[aria-expanded="true"]+.exp__details{grid-template-rows:1fr;opacity:1;visibility:visible}
+.exp__clip{min-height:0;overflow:hidden}
+.exp__body{display:grid;column-gap:2rem;padding:0 0 1.25rem}
+.exp__body>*{grid-column:2/-2;max-width:38em;margin:0}
+.exp__body .exp__tech{margin-top:.6rem;color:var(--muted);max-width:none}
+@media (max-width:44rem){.projects--exp .exp__row{grid-template-columns:1fr 1rem;column-gap:1rem}.exp__row>:not(.exp__chev){grid-column:1}.exp__row .exp__chev{grid-column:2;grid-row:1/span 3}.projects--exp .proj__meta{align-items:flex-start;text-align:left}.exp__body{grid-template-columns:1fr;padding-top:.1rem}.exp__body>*{grid-column:1}}
 .proj__meta{color:var(--muted);white-space:nowrap;display:flex;flex-direction:column;align-items:flex-end;gap:.35rem;text-align:right}
 .proj__links{display:flex;gap:.9rem}
 .proj__links a{color:var(--ink)}
@@ -245,9 +266,9 @@ a:hover{color:var(--accent)}
 <section class="wrap section" id="experience">
   <h2 class="section__head">Experience</h2>
   <ul class="projects projects--exp">
-    <li><div class="proj"><span class="proj__name">Stripe</span><span class="proj__desc"><span class="exp__role">Software Engineering Intern</span>Engineered an XGBoost-powered recommendation engine providing local payment methods and estimated revenue for 12K+ merchants based on customer transaction data.</span><span class="proj__meta mono"><span>May – Aug 2026</span><span class="exp__tech">Python, Ruby, TypeScript, SQL</span></span></div></li>
-    <li><div class="proj"><span class="proj__name">Cornell CS</span><span class="proj__desc"><span class="exp__role">Teaching Assistant</span>TA for CS 2112, Object-Oriented Design and Data Structures (Honors), and CS 2800, Mathematical Foundations of Computing. I lead discussion sections and host office hours to help students through some of the most fun CS courses at Cornell.</span><span class="proj__meta mono"><span>Aug 2025 – Dec 2026</span></span></div></li>
-    <li><div class="proj"><span class="proj__name">Cornell AutoBoat</span><span class="proj__desc"><span class="exp__role">Co-Perception Lead</span>I co-lead the perception subteam for our autonomous boat, building deep learning models for both camera-based detection of buoys and markers and LiDAR object detection, plus custom point-cloud filtering with RANSAC and PCA.</span><span class="proj__meta mono"><span>Feb 2025 – Present</span><span class="exp__tech">C++, ROS2, PyTorch, LiDAR</span></span></div></li>
+    <li><button class="proj exp__row" type="button" aria-expanded="false" aria-controls="exp-details-0"><span class="proj__name"><svg class="exp__logo" viewBox="0 0 60 60" role="img" aria-label="Stripe logo"><g filter="url(#sWash)"><rect x="8" y="8" width="44" height="44" rx="3.5" fill="#635bff" opacity=".85"/></g><g class="sk-ink sk-hair" filter="url(#sInk)"><rect x="8" y="8" width="44" height="44" rx="3.5"/></g><g filter="url(#sInk)"><path d="M19.4 23.8 40.6 19.4V36.2L19.4 40.6Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="1" stroke-linejoin="round"/></g></svg>Stripe</span><span class="exp__role">Software Engineering Intern</span><span class="proj__meta mono">May – Aug 2026</span><svg class="exp__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.9 3.4C7.6 5 9 6.4 10.5 8.1 9 9.6 7.5 11 5.7 12.7"/></svg></button><div class="exp__details" id="exp-details-0"><div class="exp__clip"><div class="exp__body"><p>Engineered an XGBoost-powered recommendation engine providing local payment methods and estimated revenue for 12K+ merchants based on customer transaction data.</p><p class="exp__tech mono">Python, Ruby, TypeScript, SQL</p></div></div></div></li>
+    <li><button class="proj exp__row" type="button" aria-expanded="false" aria-controls="exp-details-1"><span class="proj__name"><svg class="exp__logo" viewBox="0 0 60 60" role="img" aria-label="Cornell University logo"><g filter="url(#sWash)"><circle cx="30" cy="30" r="25" fill="#b8312f" opacity=".6"/><circle cx="30" cy="30" r="18" style="fill:var(--card)"/><path d="M22 21H38V32C38 38 34 41.5 30 43 26 41.5 22 38 22 32Z" fill="#b8312f" opacity=".28"/></g><g filter="url(#sInk)" fill="none" stroke="#fbfaf6" stroke-width="2.2" stroke-dasharray="2.4 2"><circle cx="30" cy="30" r="21.5"/></g><g class="sk-ink" filter="url(#sInk)"><circle cx="30" cy="30" r="25"/><circle cx="30" cy="30" r="18"/><path d="M22 21H38V32C38 38 34 41.5 30 43 26 41.5 22 38 22 32Z"/><path class="sk-fine" d="M22 28.5H38M24 22.6h4.4v2.3c0 1.5-1.1 2.4-2.2 2.8-1.1-.4-2.2-1.3-2.2-2.8ZM31.6 22.6H36v2.3c0 1.5-1.1 2.4-2.2 2.8-1.1-.4-2.2-1.3-2.2-2.8ZM24.6 32.6Q27.5 31.2 30 32.6 32.5 31.2 35.4 32.6V37.4Q32.5 36 30 37.4 27.5 36 24.6 37.4ZM30 32.6V37.4"/></g></svg>Cornell CS</span><span class="exp__role">Teaching Assistant</span><span class="proj__meta mono">Aug 2025 – Dec 2026</span><svg class="exp__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.9 3.4C7.6 5 9 6.4 10.5 8.1 9 9.6 7.5 11 5.7 12.7"/></svg></button><div class="exp__details" id="exp-details-1"><div class="exp__clip"><div class="exp__body"><p>TA for CS 2112, Object-Oriented Design and Data Structures (Honors), and CS 2800, Mathematical Foundations of Computing. I lead discussion sections and host office hours to help students through some of the most fun CS courses at Cornell.</p></div></div></div></li>
+    <li><button class="proj exp__row" type="button" aria-expanded="false" aria-controls="exp-details-2"><span class="proj__name"><svg class="exp__logo" viewBox="0 0 60 60" role="img" aria-label="Cornell AutoBoat logo"><g filter="url(#sWash)"><path d="M12 31H52L57 26 50 42H20Z" fill="#5d6470" opacity=".75"/><path d="M22 31L30 22H44L48 31Z" fill="#9aa3b0" opacity=".7"/></g><g class="sk-ink" filter="url(#sInk)"><path d="M12 31H52L57 26 50 42H20Z"/><path d="M22 31L30 22H44L48 31"/><path class="sk-fine" d="M33 27H44"/><path class="sk-faint" d="M8 48Q18 46 28 48T52 47"/></g><g filter="url(#sInk)" fill="none" stroke="#b8312f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 17H14L18 21H26M7 24.5H15L18.5 28M10 11H21L25 15"/><g style="fill:var(--card)"><circle cx="4" cy="17" r="1.8"/><circle cx="5.5" cy="24.5" r="1.8"/><circle cx="8.5" cy="11" r="1.8"/></g></g></svg>Cornell AutoBoat</span><span class="exp__role">Co-Perception Lead</span><span class="proj__meta mono">Feb 2025 – Present</span><svg class="exp__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.9 3.4C7.6 5 9 6.4 10.5 8.1 9 9.6 7.5 11 5.7 12.7"/></svg></button><div class="exp__details" id="exp-details-2"><div class="exp__clip"><div class="exp__body"><p>I co-lead the perception subteam for our autonomous boat, building deep learning models for both camera-based detection of buoys and markers and LiDAR object detection, plus custom point-cloud filtering with RANSAC and PCA.</p><p class="exp__tech mono">C++, ROS2, PyTorch, LiDAR</p></div></div></div></li>
   </ul>
 </section>
 
@@ -1374,6 +1395,12 @@ a:hover{color:var(--accent)}
 
   if (!cfg.skip) playIntro(); else scheduleIdle(2500);
 })();
+</script>
+<script>
+/* experience dropdowns */
+document.querySelectorAll('.exp__row').forEach(function (b) {
+  b.addEventListener('click', function () { b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); });
+});
 </script>
 </body>
 </html>
